@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вадим — Fullstack-разработчик</title>
+  <meta name="description" content="Разработка сайтов, Telegram-ботов и скриптов автоматизации. Полный цикл: от задачи до работающего продукта.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">Вадим<span class="logo__dot">.pro</span></a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#about">Обо мне</a>
+        <a href="#process">Как работаем</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#contacts" class="btn btn--small header__cta">Обсудить задачу</a>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <p class="hero__tag">Fullstack-разработчик</p>
+        <h1 class="hero__title">Сайты, боты и автоматизация <span class="accent">под ключ</span></h1>
+        <p class="hero__text">
+          Разрабатываю веб-проекты от постановки задачи до работающего продукта:
+          лендинги и сайты, Telegram-боты, парсеры и интеграции с API.
+          Передаю исходный код и инструкцию — вы не привязаны к исполнителю.
+        </p>
+        <div class="hero__actions">
+          <a href="#contacts" class="btn">Обсудить проект</a>
+          <a href="#services" class="btn btn--ghost">Что я делаю</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>3–7 дней</strong><span>типовой сайт под ключ</span></li>
+          <li><strong>1 день</strong><span>Telegram-бот или скрипт</span></li>
+          <li><strong>Гарантия</strong><span>правки после сдачи</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section__title">Услуги</h2>
+        <p class="section__subtitle">Беру задачу целиком: разбор, решение, сдача работающего результата.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon">🌐</div>
+            <h3>Сайты под ключ</h3>
+            <p>Лендинги и многостраничные сайты: адаптивная вёрстка под телефоны и планшеты, быстрая загрузка, подключение домена и хостинга.</p>
+            <ul class="card__tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon">🤖</div>
+            <h3>Telegram-боты</h3>
+            <p>Боты для бизнеса: приём заявок, уведомления, каталоги, оплата. Бот работает 24/7 и экономит часы на рутине.</p>
+            <ul class="card__tags">
+              <li>Python</li><li>Telegram Bot API</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon">⚙️</div>
+            <h3>Автоматизация и парсеры</h3>
+            <p>Скрипты, которые делают за вас рутину: сбор цен и данных с сайтов, обработка таблиц и документов, отчёты в Excel.</p>
+            <ul class="card__tags">
+              <li>Python</li><li>Excel/CSV</li><li>API</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon">🗄️</div>
+            <h3>Backend и базы данных</h3>
+            <p>Серверная часть: REST API, авторизация, работа с MySQL и PostgreSQL. Доработка существующих проектов.</p>
+            <ul class="card__tags">
+              <li>Node.js</li><li>PHP</li><li>SQL</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div class="about__content">
+          <h2 class="section__title">Обо мне</h2>
+          <p>
+            Меня зовут Вадим, я fullstack-разработчик. Делаю проекты полного цикла:
+            сам разбираю задачу, предлагаю решение, пишу код и сдаю готовый продукт.
+          </p>
+          <p>
+            Работаю с современным стеком: <strong>JavaScript, TypeScript, Python, Node.js, PHP,
+            MySQL, PostgreSQL, Git, Docker</strong>. Код оформляю аккуратно и комментирую —
+            в нём легко разобраться и через год.
+          </p>
+          <p>
+            На связи каждый день, показываю промежуточный результат в процессе,
+            поэтому вы всегда видите, на каком этапе проект.
+          </p>
+        </div>
+        <div class="about__panel">
+          <h3>Что вы получаете</h3>
+          <ul class="checklist">
+            <li>Работающий продукт и демонстрацию до оплаты остатка</li>
+            <li>Исходный код и инструкцию по запуску</li>
+            <li>Промежуточные показы в процессе работы</li>
+            <li>Правки после сдачи в течение согласованного периода</li>
+            <li>Ответ на сообщение в течение часа в рабочее время</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <h2 class="section__title">Как мы работаем</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="step__num">1</div>
+            <h3>Заявка</h3>
+            <p>Пишете мне задачу в свободной форме — в двух словах, что нужно.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">2</div>
+            <h3>Смета и сроки</h3>
+            <p>Я разбираю задачу, предлагаю решение и называю цену и срок. Предоплата 50%.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">3</div>
+            <h3>Разработка</h3>
+            <p>Делаю работу и показываю промежуточный результат — вы видите ход процесса.</p>
+          </div>
+          <div class="step">
+            <div class="step__num">4</div>
+            <h3>Сдача</h3>
+            <p>Демонстрируем результат, вы проверяете. Оплата остатка, передача кода и инструкции.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="contacts">
+      <div class="container contacts">
+        <h2 class="section__title">Обсудим вашу задачу?</h2>
+        <p class="section__subtitle">Опишите задачу в двух предложениях — отвечу с оценкой сроков и стоимости.</p>
+        <div class="contacts__buttons">
+          <a href="https://t.me/B0CEM" class="btn btn--tg" target="_blank" rel="noopener">Написать в Telegram</a>
+          <a href="mailto:umexican@list.ru" class="btn btn--ghost">umexican@list.ru</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Вадим — разработка сайтов, ботов и автоматизации</p>
+      <a href="#hero">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
