@@ -20,5 +20,4 @@
 
 ## Демо
 
-Страница также доступна онлайн: https://ВАШ-ЛОГИН.github.io/portfolio-site/
-(после загрузки в GitHub Pages)
+Страница также доступна онлайн: https://umexican.github.io/portfolio-site/
